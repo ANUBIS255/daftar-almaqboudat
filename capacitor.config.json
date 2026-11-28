@@ -1,0 +1,6 @@
+{
+  "appId": "com.daftar.receipts",
+  "appName": "دفتر المقبوضات",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
